@@ -79,7 +79,7 @@ h1 span { color: var(--accent); }
 
 .workspace-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(310px, .85fr); align-items: start; gap: 20px; }
 .main-column, .side-column { display: flex; flex-direction: column; gap: 17px; min-width: 0; }
-.panel { min-width: 0; overflow: hidden; background: linear-gradient(145deg, rgba(29, 25, 58, .97), rgba(15, 17, 39, .99)); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.panel { min-width: 0; overflow: hidden; background: linear-gradient(145deg, rgba(35, 32, 39, .97), rgba(20, 20, 20, .99)); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
 .viewer-panel { padding: 20px; }
 .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .panel-heading h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.025em; }
