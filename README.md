@@ -47,7 +47,7 @@ Hasil deteksi ditampilkan dalam bentuk kotak pembatas (bounding box) yang menunj
 
 Proyek ini dibuat sebagai tugas pembelajaran mata pelajaran di bidang Rekayasa Perangkat Lunak (RPL).
 
-Kelas: XI RPL 1
+Kelas: XI RPL 1 (kucing)
 
 📌 Kesimpulan
 
