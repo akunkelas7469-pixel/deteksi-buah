@@ -115,7 +115,7 @@ h1 span { color: var(--accent); }
 .button { min-height: 39px; padding: 0 13px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9px; font-size: 10px; font-weight: 700; cursor: pointer; transition: transform .16s ease, background .16s ease, border-color .16s ease; }
 .button:not(:disabled):active { transform: translateY(1px); }
 .button svg { width: 16px; height: 16px; flex: 0 0 auto; }
-.button-primary { color: #ffffff; background: linear-gradient(135deg, #9069f5, #638cff); border: 1px solid #a58aff; }
+.button-primary { color: #17110b; background: linear-gradient(135deg, #ffad59, #ff812d); border: 1px solid #ffad59; }
 .button-primary:not(:disabled):hover { background: linear-gradient(135deg, #a98aff, #7ca2ff); border-color: #b9a5ff; }
 .button-secondary { color: #d5e0ee; background: rgba(143, 165, 194, .08); border: 1px solid var(--line-strong); }
 .button-secondary:not(:disabled):hover { background: rgba(143, 165, 194, .14); border-color: rgba(161, 181, 210, .4); }
