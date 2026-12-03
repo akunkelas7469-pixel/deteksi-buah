@@ -1,13 +1,13 @@
 import { YOLO, annotate } from "@ultralytics/yolo";
 
 /**
- * YOLO26 browser inference template
+ * YOLO26 browser inference template by Kelompok Kucing
  * ---------------------------------
  * Keep the default model in ./models/ so the app works from a GitHub Pages
  * project site (including repositories served below /<repository-name>/).
  */
 const CONFIG = Object.freeze({
-  defaultModelPath: "models/yolo26n.onnx",
+  defaultModelPath: "models/best.onnx",
   defaultConfidence: 0.25,
   annotation: {
     lineWidth: 3,
